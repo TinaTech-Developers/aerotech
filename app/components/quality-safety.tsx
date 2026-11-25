@@ -9,6 +9,7 @@ import {
   Target,
   Award,
   CheckCircle2,
+  Plane,
 } from "lucide-react";
 
 const commitments = [
@@ -43,6 +44,18 @@ const values = [
   "Teamwork and collaboration in everything we do",
   "Integrity, honesty and accountability",
   "Excellence in technical workmanship and customer service",
+];
+
+const supportedAircraft = [
+  "King Air Series",
+  "Cessna Caravan 208",
+  "Beechcraft Series",
+  "Piper Series",
+  "BN-2 Islander",
+  "Cessna Series",
+  "Mooney Series",
+  "Ayres Thrush Series",
+  "Partenavia Series",
 ];
 
 export default function QualitySafety() {
@@ -212,6 +225,84 @@ export default function QualitySafety() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Aircraft Supported */}
+      <div className="relative overflow-hidden bg-[#061D38]">
+        {/* Decorative background */}
+        <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full border border-white/5" />
+        <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full border border-white/5" />
+        <div className="pointer-events-none absolute -bottom-32 -left-20 h-80 w-80 rounded-full bg-[#087FC1]/10 blur-3xl" />
+
+        <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-24">
+          {/* Heading */}
+          <div className="mb-12 max-w-3xl">
+            <div className="mb-5 inline-flex items-center gap-3">
+              <span className="h-px w-10 bg-[#19B5E5]" />
+              <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#19B5E5]">
+                Aircraft Supported
+              </span>
+            </div>
+
+            <h3 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+              Supporting a Wide Range of
+              <span className="block text-[#19B5E5]">Aircraft Types</span>
+            </h3>
+
+            <p className="mt-5 max-w-2xl text-base leading-8 text-blue-100/70">
+              Aerotech provides maintenance and technical support for a range of
+              general aviation aircraft types, within its applicable authorised
+              maintenance scope.
+            </p>
+          </div>
+
+          {/* Aircraft grid */}
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {supportedAircraft.map((aircraft, index) => (
+              <div
+                key={aircraft}
+                className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.04] p-5 transition duration-300 hover:-translate-y-1 hover:border-[#19B5E5]/50 hover:bg-white/[0.08]"
+              >
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#19B5E5]/10 transition group-hover:bg-[#087FC1]">
+                  <Plane
+                    size={21}
+                    className="text-[#19B5E5] transition group-hover:text-white"
+                  />
+                </div>
+
+                <div className="flex-1">
+                  <h4 className="font-bold text-white transition group-hover:text-[#19B5E5]">
+                    {aircraft}
+                  </h4>
+                </div>
+
+                <span className="text-sm font-bold text-white/20">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          {/* Bottom link */}
+          <div className="mt-10 flex flex-col gap-5 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+            <p className="max-w-xl text-sm leading-7 text-blue-100/60">
+              Our technical capabilities cover a diverse range of aircraft.
+              Contact our team to discuss specific aircraft and maintenance
+              requirements.
+            </p>
+
+            <Link
+              href="/services/aircraft-maintenance"
+              className="group inline-flex w-fit shrink-0 items-center gap-3 rounded-lg bg-[#087FC1] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#19B5E5]"
+            >
+              View Full Capability List
+              <ArrowUpRight
+                size={18}
+                className="transition group-hover:translate-x-1 group-hover:-translate-y-1"
+              />
+            </Link>
           </div>
         </div>
       </div>

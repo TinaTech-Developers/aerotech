@@ -66,6 +66,45 @@ const highlights = [
   "Proud member of the KSM Group of companies",
 ];
 
+const customerBenefits = [
+  {
+    icon: Users,
+    title: "Single Point of Contact",
+    description:
+      "Access multiple aviation services through one trusted organisation, simplifying coordination and communication.",
+  },
+  {
+    icon: Plane,
+    title: "Reduced Aircraft Downtime",
+    description:
+      "Coordinated technical support helps customers manage maintenance requirements and minimise operational interruptions.",
+  },
+  {
+    icon: Gauge,
+    title: "Faster Turnaround Times",
+    description:
+      "Integrated technical capabilities support efficient service coordination and maintenance workflows.",
+  },
+  {
+    icon: Wrench,
+    title: "Specialist Technical Expertise",
+    description:
+      "Benefit from multidisciplinary engineering, maintenance and specialist aviation capabilities.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Airworthiness Confidence",
+    description:
+      "Responsible maintenance practices and technical support help customers maintain confidence in aircraft airworthiness.",
+  },
+  {
+    icon: CheckCircle2,
+    title: "Reliable Service Delivery",
+    description:
+      "A customer-focused approach built around professional service, clear communication and dependable technical support.",
+  },
+];
+
 export default function WhyChooseAerotech() {
   return (
     <section className="overflow-hidden bg-white">
@@ -82,18 +121,15 @@ export default function WhyChooseAerotech() {
             </div>
 
             <h2 className="max-w-2xl text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-              In Aviation,
-              <span className="block text-[#19B5E5]">
-                Reliability Is Everything.
-              </span>
+              Everything Aviation
+              <span className="block text-[#19B5E5]">Under One Roof</span>
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
-              Aerotech Technicians brings together aircraft maintenance, engine
-              and propeller services, instrument calibration and specialist
-              aviation engineering. Built on more than five decades of aviation
-              experience in Zimbabwe, we are committed to quality, reliability
-              and keeping our customers flying with confidence.
+              From routine inspections and major maintenance to engine support,
+              propeller overhauls, calibration and specialist aviation services,
+              Aerotech provides a complete range of technical solutions through
+              a single trusted organisation.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -156,6 +192,80 @@ export default function WhyChooseAerotech() {
           </div>
         </div>
       </div>
+
+      {/* WHY CUSTOMERS CHOOSE AEROTECH */}
+      <section className="relative overflow-hidden bg-[#F5F8FC]">
+        <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full border border-[#087FC1]/10" />
+        <div className="absolute -left-32 bottom-0 h-80 w-80 rounded-full border border-[#087FC1]/10" />
+
+        <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-24">
+          {/* Section heading */}
+          <div className="mx-auto mb-14 max-w-3xl text-center">
+            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#087FC1]">
+              <span className="h-px w-7 bg-[#19B5E5]" />
+              The Customer Advantage
+              <span className="h-px w-7 bg-[#19B5E5]" />
+            </span>
+
+            <h3 className="mt-5 text-3xl font-bold leading-tight text-[#082B52] sm:text-4xl lg:text-5xl">
+              Why Customers Choose{" "}
+              <span className="text-[#087FC1]">Aerotech</span>
+            </h3>
+
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-600">
+              More than aviation maintenance. We bring together technical
+              expertise, coordinated services and a customer-focused approach to
+              support your aircraft and operational requirements.
+            </p>
+          </div>
+
+          {/* Benefits grid */}
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {customerBenefits.map((benefit, index) => {
+              const Icon = benefit.icon;
+
+              return (
+                <div
+                  key={benefit.title}
+                  className="group relative overflow-hidden rounded-xl border border-slate-200 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:border-[#19B5E5]/50 hover:shadow-xl hover:shadow-[#087FC1]/10"
+                >
+                  {/* Top accent */}
+                  <div className="absolute left-0 top-0 h-1 w-0 bg-[#19B5E5] transition-all duration-500 group-hover:w-full" />
+
+                  <div className="flex items-center justify-between">
+                    <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#EAF6FC] text-[#087FC1] transition-all duration-500 group-hover:bg-[#087FC1] group-hover:text-white">
+                      <Icon size={26} strokeWidth={1.8} />
+                    </div>
+
+                    <span className="text-3xl font-bold text-slate-100 transition-colors group-hover:text-cyan-100">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+
+                  <h4 className="mt-7 text-lg font-bold text-[#082B52] transition-colors group-hover:text-[#087FC1]">
+                    {benefit.title}
+                  </h4>
+
+                  <p className="mt-3 text-sm leading-7 text-slate-600">
+                    {benefit.description}
+                  </p>
+
+                  <div className="mt-6 h-px w-10 bg-[#19B5E5] transition-all duration-500 group-hover:w-20" />
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Bottom statement */}
+          <div className="mt-12 flex flex-col items-center justify-center gap-3 text-center sm:flex-row">
+            <ShieldCheck className="text-[#087FC1]" size={22} />
+
+            <p className="text-sm font-semibold text-[#082B52]">
+              One trusted partner. Multiple aviation capabilities.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Reasons grid */}
       <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-24">

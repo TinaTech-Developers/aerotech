@@ -1,5 +1,13 @@
 import Link from "next/link";
-import { ArrowRight, Building2, Plane, ShieldCheck, Users } from "lucide-react";
+import {
+  ArrowRight,
+  Building2,
+  Plane,
+  ShieldCheck,
+  Users,
+  BriefcaseBusiness,
+  Landmark,
+} from "lucide-react";
 
 const references = [
   {
@@ -17,6 +25,21 @@ const references = [
     category: "Aviation & Technical Services",
     icon: Users,
   },
+  {
+    name: "Private Aircraft Owners",
+    category: "Private Aviation",
+    icon: Plane,
+  },
+  {
+    name: "Charter Operators",
+    category: "Commercial Aviation",
+    icon: BriefcaseBusiness,
+  },
+  {
+    name: "Government Organisations",
+    category: "Public Sector & Institutional",
+    icon: Landmark,
+  },
 ];
 
 export default function ClientsReferences() {
@@ -31,23 +54,25 @@ export default function ClientsReferences() {
         <div className="mx-auto mb-14 max-w-3xl text-center">
           <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-sky-100 bg-sky-50 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#087FC1]">
             <Building2 size={15} />
-            Professional Relationships
+            Trusted By
           </span>
 
           <h2 className="text-3xl font-extrabold tracking-tight text-[#082B52] sm:text-4xl lg:text-5xl">
-            Our Industry <span className="text-[#087FC1]">References</span>
+            Supporting Aviation Across{" "}
+            <span className="text-[#087FC1]">Zimbabwe and the Region.</span>
           </h2>
 
           <p className="mt-5 text-base leading-7 text-slate-600 sm:text-lg">
-            Our experience in the aviation sector is reflected in our
-            professional relationships and industry engagements. We value the
-            trust placed in our technical capabilities and commitment to
-            dependable aviation support.
+            Aerotech's experience in the aviation sector is reflected in its
+            professional relationships and engagement with aircraft owners,
+            operators and organisations. We value the trust placed in our
+            technical capabilities and commitment to dependable aviation
+            support.
           </p>
         </div>
 
-        {/* Reference cards */}
-        <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {/* References and customer categories */}
+        <div className="mx-auto grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {references.map((reference) => {
             const Icon = reference.icon;
 
@@ -108,10 +133,12 @@ export default function ClientsReferences() {
           </div>
         </div>
 
+        {/* Publication disclaimer */}
         <p className="mt-6 text-center text-xs leading-6 text-slate-400">
-          References are presented for informational purposes, subject to
+          Named references are presented for informational purposes, subject to
           permission for publication. Their inclusion does not necessarily imply
           current contractual relationships, endorsement or partnership.
+          Customer categories represent the sectors Aerotech serves.
         </p>
       </div>
     </section>

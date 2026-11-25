@@ -15,9 +15,26 @@ import {
   Award,
   Clock,
   CheckCircle2,
+  WrenchIcon,
+  ScanSearch,
 } from "lucide-react";
 
 const slides = [
+  {
+    eyebrow: "COMPLETE AVIATION SUPPORT",
+    title: "Your Aircraft.",
+    highlight: "Our Responsibility.",
+    subtitle: "Complete Aircraft, Engine & Propeller Support Under One Roof.",
+    description:
+      "Aerotech is Zimbabwe's One-Stop Shop for Aircraft Maintenance, Engineering and Specialist Aviation Support.",
+    image: "/images/aviation-hero.jpg",
+    primary: "Request a Quote",
+    primaryLink: "/contact",
+    secondary: "Speak to an Engineer",
+    secondaryLink: "/contact",
+    tag: "Complete Aviation Support",
+    number: "01",
+  },
   {
     eyebrow: "AIRCRAFT MAINTENANCE & ENGINEERING",
     title: "In Aviation,",
@@ -31,7 +48,7 @@ const slides = [
     secondary: "Speak to Our Team",
     secondaryLink: "/contact",
     tag: "Aircraft Maintenance",
-    number: "01",
+    number: "02",
   },
   {
     eyebrow: "ENGINE & PROPELLER SERVICES",
@@ -46,7 +63,7 @@ const slides = [
     secondary: "Make an Enquiry",
     secondaryLink: "/contact",
     tag: "Engine & Propeller",
-    number: "02",
+    number: "03",
   },
   {
     eyebrow: "SPECIALIST AVIATION SUPPORT",
@@ -61,7 +78,7 @@ const slides = [
     secondary: "Contact Aerotech",
     secondaryLink: "/contact",
     tag: "One-Stop Aviation Support",
-    number: "03",
+    number: "04",
   },
   {
     eyebrow: "INSTRUMENT TESTING & CALIBRATION",
@@ -76,7 +93,7 @@ const slides = [
     secondary: "Request an Enquiry",
     secondaryLink: "/contact",
     tag: "Instrument Calibration",
-    number: "04",
+    number: "05",
   },
 ];
 
@@ -91,7 +108,7 @@ const trustPoints = [
   {
     icon: Award,
     value: "50+ Years",
-    label: "Aviation Experience",
+    label: "Supporting Aviation",
   },
   {
     icon: ShieldCheck,
@@ -100,13 +117,18 @@ const trustPoints = [
   },
   {
     icon: Plane,
-    value: "5,700 kg",
-    label: "Maximum Aircraft Weight",
+    value: "Aircraft Maintenance ",
+    label: "up to 5,700kg MAUW",
   },
   {
-    icon: CheckCircle2,
-    value: "One-Stop",
-    label: "Aviation Support",
+    icon: WrenchIcon,
+    value: "Engine & Propeller ",
+    label: "Overhaul Support",
+  },
+  {
+    icon: ScanSearch,
+    value: "Calibration & NDT ",
+    label: "Specialists",
   },
 ];
 
@@ -241,7 +263,7 @@ export default function Hero() {
           ))}
 
           {/* Slide controls */}
-          <div className="absolute bottom-8 left-5 right-5 flex items-center justify-between lg:left-8 lg:right-8">
+          <div className="absolute bottom-16 left-5 right-5 flex items-center justify-between lg:left-8 lg:right-8">
             <div className="flex items-center gap-4">
               <span className="text-2xl font-black text-white">
                 {slides[current].number}
@@ -303,7 +325,7 @@ export default function Hero() {
 
       {/* Trust and experience strip */}
       <div className="relative z-20 border-t border-white/10 bg-white">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-slate-200 px-5 sm:grid-cols-4 sm:divide-y-0 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-y divide-slate-200 px-5 sm:grid-cols-5 sm:divide-y-0 lg:px-8">
           {trustPoints.map((point) => {
             const Icon = point.icon;
 

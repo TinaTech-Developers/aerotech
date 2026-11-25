@@ -24,3 +24,225 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ==========================================
+   AEROTECH PREMIUM CINEMATIC INTRO
+========================================== */
+
+.welcome-overlay-enter {
+  animation: aeroBackdrop 0.8s ease-out both;
+}
+
+.welcome-overlay-exit {
+  animation: aeroBackdropExit 0.7s ease-in both;
+}
+
+/* Main card entrance */
+.welcome-card-enter {
+  animation: aeroCardEntrance 1.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: center center;
+  will-change: transform, opacity, filter;
+}
+
+.welcome-card-exit {
+  animation: aeroCardExit 0.65s cubic-bezier(0.7, 0, 0.84, 0) both;
+}
+
+@keyframes aeroBackdrop {
+  0% {
+    opacity: 0;
+    backdrop-filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    backdrop-filter: blur(14px);
+  }
+}
+
+@keyframes aeroBackdropExit {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes aeroCardEntrance {
+  0% {
+    opacity: 0;
+    transform: perspective(1200px) translate3d(0, 150px, -250px) rotateX(18deg)
+      scale(0.65);
+    filter: blur(20px);
+  }
+
+  45% {
+    opacity: 1;
+    filter: blur(0);
+    transform: perspective(1200px) translate3d(0, -15px, 0) rotateX(-2deg)
+      scale(1.035);
+  }
+
+  70% {
+    transform: perspective(1200px) translate3d(0, 5px, 0) rotateX(1deg)
+      scale(0.99);
+  }
+
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: perspective(1200px) translate3d(0, 0, 0) rotateX(0) scale(1);
+  }
+}
+
+@keyframes aeroCardExit {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.75) translateY(100px);
+    filter: blur(15px);
+  }
+}
+
+/* ==========================================
+   CYAN LIGHT SWEEP
+========================================== */
+
+.welcome-card-enter::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  z-index: 20;
+  width: 80%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #19b5e5,
+    #ffffff,
+    #19b5e5,
+    transparent
+  );
+  box-shadow: 0 0 25px #19b5e5;
+  animation: aeroLightSweep 2s ease-in-out 1s both;
+}
+
+@keyframes aeroLightSweep {
+  0% {
+    left: -120%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* ==========================================
+   STAGGERED CONTENT REVEAL
+========================================== */
+
+.welcome-card-enter .welcome-brand {
+  animation: aeroContent 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.8s both;
+}
+
+.welcome-card-enter .welcome-eyebrow {
+  animation: aeroContent 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.05s both;
+}
+
+.welcome-card-enter .welcome-heading {
+  animation: aeroHeading 1.1s cubic-bezier(0.16, 1, 0.3, 1) 1.25s both;
+}
+
+.welcome-card-enter .welcome-description {
+  animation: aeroContent 1s cubic-bezier(0.16, 1, 0.3, 1) 1.65s both;
+}
+
+.welcome-card-enter .welcome-services {
+  animation: aeroContent 1s cubic-bezier(0.16, 1, 0.3, 1) 1.95s both;
+}
+
+.welcome-card-enter .welcome-action {
+  animation: aeroButton 1s cubic-bezier(0.16, 1, 0.3, 1) 2.25s both;
+}
+
+@keyframes aeroContent {
+  0% {
+    opacity: 0;
+    transform: translateY(45px);
+    filter: blur(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes aeroHeading {
+  0% {
+    opacity: 0;
+    transform: translateX(-65px) skewX(-5deg);
+    filter: blur(12px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateX(0) skewX(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes aeroButton {
+  0% {
+    opacity: 0;
+    transform: translateY(35px) scale(0.85);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.04);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+.welcome-card-enter button {
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.welcome-card-enter button:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(25, 181, 229, 0.3);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .welcome-overlay-enter,
+  .welcome-overlay-exit,
+  .welcome-card-enter,
+  .welcome-card-exit,
+  .welcome-card-enter::before,
+  .welcome-card-enter .welcome-brand,
+  .welcome-card-enter .welcome-eyebrow,
+  .welcome-card-enter .welcome-heading,
+  .welcome-card-enter .welcome-description,
+  .welcome-card-enter .welcome-services,
+  .welcome-card-enter .welcome-action {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}

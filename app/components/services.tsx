@@ -97,6 +97,44 @@ const services = [
   },
 ];
 
+const comprehensiveSupport = [
+  {
+    number: "01",
+    title: "Aircraft Maintenance",
+    description:
+      "Scheduled maintenance, inspections, defect rectification, airworthiness support and aircraft rebuilding.",
+    icon: Plane,
+  },
+  {
+    number: "02",
+    title: "Engine & Propeller Overhauls",
+    description:
+      "Engine maintenance, overhaul support, PT6 component support, propeller overhauls and dynamic balancing.",
+    icon: Settings,
+  },
+  {
+    number: "03",
+    title: "Calibration Laboratory",
+    description:
+      "Traceable calibration services for aviation and industrial equipment.",
+    icon: Gauge,
+  },
+  {
+    number: "04",
+    title: "Engineering & NDT",
+    description:
+      "Structural repairs, fabrication, non-destructive testing and specialist engineering solutions.",
+    icon: Wrench,
+  },
+  {
+    number: "05",
+    title: "Airworthiness & Compliance",
+    description:
+      "Continuing airworthiness support, technical records, compliance and regulatory liaison.",
+    icon: ShieldCheck,
+  },
+];
+
 export default function Services() {
   return (
     <section
@@ -258,6 +296,96 @@ export default function Services() {
             );
           })}
         </div>
+
+        {/* Comprehensive Aviation Support */}
+        <section className="relative mt-24 overflow-hidden rounded-2xl bg-[#082B52] px-6 py-14 sm:px-10 lg:px-14 lg:py-16">
+          {/* Decorative elements */}
+          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-white/5" />
+          <div className="pointer-events-none absolute -right-12 -top-12 h-56 w-56 rounded-full border border-white/5" />
+          <div className="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-[#087FC1]/10 blur-3xl" />
+
+          <div className="relative">
+            {/* Heading */}
+            <div className="mb-12 max-w-2xl">
+              <div className="mb-5 inline-flex items-center gap-3">
+                <span className="h-px w-10 bg-[#19B5E5]" />
+                <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#19B5E5]">
+                  Our Capabilities
+                </span>
+              </div>
+
+              <h2 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
+                Comprehensive Aviation
+                <span className="block text-[#19B5E5]">Support</span>
+              </h2>
+
+              <p className="mt-5 max-w-xl text-base leading-8 text-blue-100/75">
+                From routine aircraft maintenance to specialist engineering,
+                calibration and airworthiness support, Aerotech brings essential
+                aviation capabilities together through one coordinated service
+                partner.
+              </p>
+            </div>
+
+            {/* Capability cards */}
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {comprehensiveSupport.map((item) => {
+                const Icon = item.icon;
+
+                return (
+                  <div
+                    key={item.number}
+                    className="group relative overflow-hidden rounded-xl border border-white/10 bg-white/[0.05] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#19B5E5]/60 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-black/10"
+                  >
+                    <div className="mb-7 flex items-center justify-between">
+                      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#19B5E5]/10 transition duration-300 group-hover:bg-[#19B5E5]">
+                        <Icon
+                          size={23}
+                          className="text-[#19B5E5] transition duration-300 group-hover:text-white"
+                        />
+                      </div>
+
+                      <span className="text-3xl font-black text-white/10 transition group-hover:text-[#19B5E5]/40">
+                        {item.number}
+                      </span>
+                    </div>
+
+                    <h3 className="text-lg font-bold text-white transition group-hover:text-[#19B5E5]">
+                      {item.title}
+                    </h3>
+
+                    <p className="mt-3 text-sm leading-7 text-blue-100/65">
+                      {item.description}
+                    </p>
+
+                    <div className="mt-6 h-px w-10 bg-[#19B5E5]/60 transition-all duration-300 group-hover:w-20" />
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Supporting statement */}
+            <div className="mt-10 flex flex-col gap-4 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
+              <p className="max-w-xl text-sm leading-7 text-blue-100/70">
+                Multiple specialist capabilities. One trusted aviation support
+                partner.
+              </p>
+
+              <Link
+                href="/contact"
+                className="group inline-flex w-fit items-center gap-3 text-sm font-bold text-white transition hover:text-[#19B5E5]"
+              >
+                Discuss Your Requirements
+                <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#19B5E5]/40 transition group-hover:bg-[#087FC1]">
+                  <ArrowUpRight
+                    size={17}
+                    className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  />
+                </span>
+              </Link>
+            </div>
+          </div>
+        </section>
 
         {/* Bottom CTA */}
         <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#087FC1]/15 bg-white p-7 shadow-sm sm:p-9 lg:flex-row lg:items-center">
