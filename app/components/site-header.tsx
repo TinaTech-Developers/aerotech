@@ -21,6 +21,7 @@ import {
   DraftingCompass,
   Package,
 } from "lucide-react";
+import Image from "next/image";
 
 const services = [
   {
@@ -119,8 +120,13 @@ export default function SiteHeader() {
             onClick={closeMenu}
             className="group flex shrink-0 items-center gap-3"
           >
-            <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#082B52] text-white shadow-md transition group-hover:bg-[#087FC1]">
-              <Plane size={27} strokeWidth={1.8} />
+            <div className="flex h-14 w-14 items-center justify-center  ">
+              <Image
+                src={"/logo.png"}
+                height={120}
+                width={120}
+                alt="aerotech technicians"
+              />
             </div>
 
             <div className="flex flex-col leading-none">
@@ -128,7 +134,7 @@ export default function SiteHeader() {
                 AEROTECH
               </span>
               <span className="mt-1 text-[10px] font-bold tracking-[0.35em] text-[#087FC1]">
-                (PVT) LTD
+                Technicians (PVT) LTD
               </span>
             </div>
           </Link>

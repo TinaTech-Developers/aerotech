@@ -9,6 +9,7 @@ import {
   ShieldCheck,
   ChevronRight,
 } from "lucide-react";
+import Image from "next/image";
 
 const quickLinks = [
   { name: "Home", href: "/" },
@@ -65,8 +66,13 @@ export default function Footer() {
           {/* Company information */}
           <div>
             <Link href="/" className="inline-flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#087FC1] text-white">
-                <Plane size={27} />
+              <div className="flex h-12 w-12 items-center justify-center  ">
+                <Image
+                  src={"/logo.png"}
+                  height={120}
+                  width={120}
+                  alt="aerotech technicians"
+                />
               </div>
 
               <div>
