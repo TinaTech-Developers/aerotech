@@ -77,7 +77,7 @@ export default function OurHistory() {
           <div className="relative">
             <div className="relative h-[380px] overflow-hidden rounded-2xl shadow-xl sm:h-[470px]">
               <Image
-                src="/images/about/company-history.jpg"
+                src="/images/about/Maintenance Hangar.png"
                 alt="Aircraft maintenance and aviation engineering"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

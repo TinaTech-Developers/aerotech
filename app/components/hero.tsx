@@ -21,79 +21,50 @@ import {
 
 const slides = [
   {
-    eyebrow: "COMPLETE AVIATION SUPPORT",
-    title: "Your Aircraft.",
-    highlight: "Our Responsibility.",
-    subtitle: "Complete Aircraft, Engine & Propeller Support Under One Roof.",
+    eyebrow: "ENGINE & PROPELLER OVERHAULS",
+    title: "Powering Your Aircraft.",
+    highlight: "Restoring Performance.",
+    subtitle: "Specialist Engine & Propeller Maintenance and Overhauls.",
     description:
-      "Aerotech is Zimbabwe's One-Stop Shop for Aircraft Maintenance, Engineering and Specialist Aviation Support.",
-    image: "/images/aviation-hero.jpg",
-    primary: "Request a Quote",
-    primaryLink: "/contact",
+      "Technical expertise in piston engine support, PT6A component repair and overhaul, and propeller maintenance, servicing and dynamic balancing.",
+    image: "/images/Prop Shop.png",
+    primary: "Explore Engine & Propeller Services",
+    primaryLink: "/services/engine-propeller",
     secondary: "Speak to an Engineer",
     secondaryLink: "/contact",
-    tag: "Complete Aviation Support",
+    tag: "Engine & Propeller Overhauls",
     number: "01",
   },
   {
     eyebrow: "AIRCRAFT MAINTENANCE & ENGINEERING",
-    title: "In Aviation,",
-    highlight: "Reliability is Everything.",
-    subtitle: "Your Trusted Partner in Airworthiness.",
+    title: "Your Aircraft.",
+    highlight: "Our Responsibility.",
+    subtitle: "Keeping You Flying with Confidence.",
     description:
-      "CAAZ-approved aircraft maintenance, repair and rebuilding capability for general aviation aircraft up to 5,700 kg maximum all-up weight.",
-    image: "/images/aviation-hero.jpg",
+      "CAAZ-approved aircraft maintenance, repair and rebuilding services for general aviation aircraft up to 5,700 kg maximum all-up weight.",
+    image: "/images/Maintenance.png",
     primary: "Explore Aircraft Maintenance",
     primaryLink: "/services/aircraft-maintenance",
-    secondary: "Speak to Our Team",
+    secondary: "Request a Quote",
     secondaryLink: "/contact",
     tag: "Aircraft Maintenance",
     number: "02",
   },
   {
-    eyebrow: "ENGINE & PROPELLER SERVICES",
-    title: "Keeping Your Aircraft",
-    highlight: "Powered with Confidence.",
-    subtitle: "Engine & Propeller Maintenance and Overhauls.",
-    description:
-      "Specialist support for Lycoming, Continental and PT6A engine capabilities, together with Hartzell and McCauley propeller services.",
-    image: "/images/aviation-engine.jpg",
-    primary: "Explore Engine Services",
-    primaryLink: "/services/engine-propeller",
-    secondary: "Make an Enquiry",
-    secondaryLink: "/contact",
-    tag: "Engine & Propeller",
-    number: "03",
-  },
-  {
-    eyebrow: "SPECIALIST AVIATION SUPPORT",
+    eyebrow: "COMPLETE AVIATION SUPPORT",
     title: "Everything Aviation.",
     highlight: "Under One Roof.",
-    subtitle: "Multiple Technical Capabilities. One Trusted Partner.",
+    subtitle:
+      "Zimbabwe's One-Stop Shop for Aircraft Maintenance, Engineering and Specialist Aviation Support.",
     description:
-      "From airframe engineering and electrical systems to NDT, electroplating, instrument support and specialist engineering services.",
-    image: "/images/aviation-engineering.jpg",
-    primary: "Discover Our Services",
+      "Bringing together aircraft maintenance, airframe engineering, instrument calibration, NDT, electroplating, electrical systems and specialist technical capabilities.",
+    image: "/images/Maintenance Hangar.png",
+    primary: "Explore All Services",
     primaryLink: "/services",
     secondary: "Contact Aerotech",
     secondaryLink: "/contact",
-    tag: "One-Stop Aviation Support",
-    number: "04",
-  },
-  {
-    eyebrow: "INSTRUMENT TESTING & CALIBRATION",
-    title: "Precision in Every",
-    highlight: "Measurement.",
-    subtitle: "Specialist Calibration and Technical Support.",
-    description:
-      "Dedicated pressure, temperature, electrical and standard measurement instrument testing and calibration capabilities.",
-    image: "/images/aviation-instruments.jpg",
-    primary: "Explore Calibration",
-    primaryLink: "/services/instrument-calibration",
-    secondary: "Request an Enquiry",
-    secondaryLink: "/contact",
-    tag: "Instrument Calibration",
-    number: "05",
+    tag: "Complete Aviation Support",
+    number: "03",
   },
 ];
 
@@ -214,7 +185,7 @@ export default function Hero() {
                 </div>
 
                 {/* Heading */}
-                <h1 className="max-w-3xl text-4xl font-black leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[64px]">
+                <h1 className="max-w-3xl text-3xl font-black leading-[1.08] tracking-tight text-white sm:text-4xl md:text-5xl lg:text-[54px]">
                   {slide.title}
                   <span className="block text-[#19B5E5]">
                     {slide.highlight}

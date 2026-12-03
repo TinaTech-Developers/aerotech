@@ -63,7 +63,7 @@ export default function CompanyHistory() {
           <div>
             <div className="relative h-[340px] overflow-hidden rounded-3xl shadow-xl sm:h-[420px]">
               <Image
-                src="/images/about/company-history.jpg"
+                src="/images/about/Outside hangar.png"
                 alt="Aircraft maintenance and engineering"
                 fill
                 sizes="(max-width: 1024px) 100vw, 45vw"

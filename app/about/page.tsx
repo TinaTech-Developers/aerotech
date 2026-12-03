@@ -15,7 +15,7 @@ export default function AboutPage() {
       <CompanyHistory />
       <VisionMission />
       <CoreValues />
-      <KSMGroup />
+      {/* <KSMGroup /> */}
       <ManagementTeam />
       <AboutCTA />
     </main>

@@ -36,7 +36,7 @@ export default function ExperienceCredibility() {
           <div className="relative">
             <div className="relative min-h-[420px] overflow-hidden rounded-2xl bg-[#082B52] sm:min-h-[520px]">
               <Image
-                src="/images/experience/aviation-experience.jpg"
+                src="/images/experience/outside hangar_edited.png"
                 alt="Aerotech aviation maintenance and aircraft engineering"
                 fill
                 priority={false}

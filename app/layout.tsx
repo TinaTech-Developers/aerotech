@@ -78,7 +78,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <SiteHeader />
-        <WelcomeModal />
+        {/* <WelcomeModal /> */}
         {children}
         <Footer />
       </body>

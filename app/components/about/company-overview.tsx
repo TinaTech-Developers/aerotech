@@ -51,7 +51,7 @@ export default function CompanyOverview() {
           <div className="relative">
             <div className="relative h-[380px] overflow-hidden rounded-3xl shadow-xl sm:h-[480px]">
               <Image
-                src="/images/about/company-overview.jpg"
+                src="/images/about/Maintenance Hangar.png"
                 alt="Aircraft at Aerotech aviation maintenance and engineering facility"
                 fill
                 priority

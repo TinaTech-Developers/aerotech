@@ -19,7 +19,7 @@ const services = [
     title: "Aircraft Maintenance",
     description:
       "Aircraft maintenance, scheduled servicing, repairs and rebuilding for general aviation aircraft within our authorised maintenance scope, including aircraft up to 5,700 kg Maximum All-up Weight.",
-    image: "/images/services/aircraft-maintenance.jpg",
+    image: "/images/services/Rebuild.png",
     icon: Plane,
     link: "/services/aircraft-maintenance",
     category: "AIRCRAFT MAINTENANCE",
@@ -30,7 +30,7 @@ const services = [
     title: "Engine & Propeller Overhauls",
     description:
       "Specialist engine maintenance, piston engine overhauls, Pratt & Whitney PT6A component support, and propeller maintenance and overhaul services.",
-    image: "/images/services/engine-overhaul.jpg",
+    image: "/images/services/Engine.png",
     icon: Settings,
     link: "/services/engine-propeller",
     category: "ENGINE & PROPELLER",
@@ -40,7 +40,7 @@ const services = [
     title: "Instrument Calibration",
     description:
       "Instrument testing, inspection and calibration services covering pressure, temperature, electrical and other measurement instruments.",
-    image: "/images/services/instrument-calibration.jpg",
+    image: "/images/services/Components Landing Gear Rig.png",
     icon: Gauge,
     link: "/services/instrument-calibration",
     category: "TESTING & CALIBRATION",
@@ -50,7 +50,7 @@ const services = [
     title: "Electrical & Radio Services",
     description:
       "Aircraft electrical and radio systems support, installations, troubleshooting, component maintenance and specialist technical services.",
-    image: "/images/services/electrical-radio.jpg",
+    image: "/images/services/IMG_1171_edited.png",
     icon: Radio,
     link: "/services/electrical-radio",
     category: "ELECTRICAL & RADIO",
@@ -60,7 +60,7 @@ const services = [
     title: "Airframe & Sheet Metal Engineering",
     description:
       "Airframe engineering, structural inspections, sheet metal fabrication and repairs, aircraft refurbishment, and associated specialist engineering work.",
-    image: "/images/services/airframe-engineering.jpg",
+    image: "/images/services/Rebuild.png",
     icon: Wrench,
     link: "/services/airframe-engineering",
     category: "AIRFRAME ENGINEERING",
@@ -70,7 +70,7 @@ const services = [
     title: "NDT & Corrosion Protection",
     description:
       "Non-Destructive Testing support, including Magnetic Particle and Fluorescent Penetrant Inspection, alongside corrosion protection and electroplating services.",
-    image: "/images/services/ndt-corrosion.jpg",
+    image: "/images/services/NDT 2.png",
     icon: ShieldCheck,
     link: "/services/ndt-corrosion",
     category: "INSPECTION & PROTECTION",
@@ -80,7 +80,7 @@ const services = [
     title: "Precision Engineering",
     description:
       "Specialist engineering capabilities including machining, aluminium welding, component fabrication, cable fabrication and related technical workshop services.",
-    image: "/images/services/precision-engineering.jpg",
+    image: "/images/services/Prop Shop2.png",
     icon: Cog,
     link: "/services/precision-engineering",
     category: "SPECIALIST ENGINEERING",

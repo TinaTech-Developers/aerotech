@@ -7,7 +7,7 @@ export default function AboutHero() {
     <section className="relative isolate min-h-[480px] overflow-hidden bg-[#061D38] sm:min-h-[540px] lg:min-h-[600px]">
       {/* Background image */}
       <Image
-        src="/images/about/about-hero.jpg"
+        src="/images/about/IMG_1124_edited.png"
         alt="Aircraft at an aviation maintenance and engineering facility"
         fill
         priority

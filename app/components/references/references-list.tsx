@@ -9,82 +9,42 @@ import {
 
 const references = [
   {
-    name: "ZACS",
+    name: "AFZ",
     category: "Aviation",
     icon: Plane,
     number: "01",
   },
   {
-    name: "GRAND AIR",
+    name: "GRAND AIR Charter Servivce",
     category: "Aviation",
     icon: Plane,
     number: "02",
   },
+
   {
-    name: "AGRIC AIR",
+    name: "CATS",
     category: "Aviation",
     icon: Plane,
     number: "03",
   },
   {
-    name: "HAC",
+    name: "CATA",
     category: "Aviation",
     icon: Plane,
     number: "04",
   },
+
   {
-    name: "CATS",
+    name: "Charter Operators",
     category: "Aviation",
     icon: Plane,
     number: "05",
   },
   {
-    name: "CATA",
+    name: "Private Operators",
     category: "Aviation",
     icon: Plane,
     number: "06",
-  },
-  {
-    name: "GUTHRIE",
-    category: "Aviation",
-    icon: Plane,
-    number: "07",
-  },
-  {
-    name: "EXECUTIVE AIR",
-    category: "Aviation",
-    icon: Plane,
-    number: "08",
-  },
-  {
-    name: "Air Force of Zimbabwe",
-    category: "Aviation",
-    icon: Plane,
-    number: "09",
-  },
-  {
-    name: "ZASTI",
-    category: "Aviation Training",
-    icon: GraduationCap,
-    number: "10",
-  },
-  {
-    name: "Zambia Air Services",
-    category: "Aviation",
-    icon: Plane,
-    number: "11",
-  },
-  {
-    name: "Schweppes Zimbabwe Limited",
-    category: "Industrial & Commercial",
-    icon: Factory,
-    number: "12",
-  },
-  {
-    name: "Civil Aviation Authority of Zimbabwe",
-    category: "Civil Aviation",
-    icon: Landmark,
-    number: "13",
   },
 ];
 

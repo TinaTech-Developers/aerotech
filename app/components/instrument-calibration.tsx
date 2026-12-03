@@ -105,7 +105,7 @@ export default function InstrumentCalibration() {
           {/* Image panel */}
           <div className="relative min-h-[400px] overflow-hidden rounded-xl bg-[#061D38] lg:min-h-full">
             <Image
-              src="/images/calibration-laboratory.jpg"
+              src="/images/services/Components Landing Gear Rig.png"
               alt="Precision measurement and instrument testing equipment"
               fill
               className="object-cover"

@@ -81,7 +81,7 @@ export default function About() {
           <div className="relative">
             <div className="relative h-[360px] overflow-hidden rounded-2xl sm:h-[460px]">
               <Image
-                src="/images/about-aerotech.jpg"
+                src="/images/IMG_1124_edited.png"
                 alt="Aircraft maintenance and engineering"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -92,9 +92,9 @@ export default function About() {
 
               <div className="absolute bottom-6 left-6 right-6">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#19B5E5]">
-                  Aerotech (Pvt) Ltd
+                  Aerotech Technicians (Pvt) Ltd
                 </p>
-                <p className="mt-2 text-2xl font-bold text-white">
+                <p className="mt-2 text-xl font-bold text-white">
                   Precision. Safety. Excellence.
                 </p>
               </div>
@@ -222,7 +222,7 @@ export default function About() {
         </div>
 
         {/* Vision and mission */}
-        <div className="mt-16 grid gap-6 md:grid-cols-2">
+        {/* <div className="mt-16 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl bg-[#082B52] p-8 sm:p-10">
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white/10">
               <Plane size={25} className="text-[#19B5E5]" />
@@ -251,7 +251,7 @@ export default function About() {
               To make aircraft maintenance safe and affordable.
             </h3>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

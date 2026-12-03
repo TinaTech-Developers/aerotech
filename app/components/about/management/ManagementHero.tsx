@@ -33,7 +33,7 @@ export default function ManagementHero() {
       {/* Background image */}
       <div className="absolute inset-0 -z-20">
         <Image
-          src="/images/about/management-hero.jpg"
+          src="/images/about/Maintenance.png"
           alt="Aerotech aviation management and technical team"
           fill
           priority
@@ -126,7 +126,7 @@ export default function ManagementHero() {
         <div className="relative mx-auto hidden w-full max-w-md lg:block">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/15 bg-[#0B3155] shadow-2xl shadow-black/30">
             <Image
-              src="/images/about/management-team.jpg"
+              src="/images/about/Maintenance.png"
               alt="Aerotech management and aviation professionals"
               fill
               className="object-cover"
