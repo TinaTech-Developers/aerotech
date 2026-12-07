@@ -20,6 +20,7 @@ import {
   ArrowUpRight,
   DraftingCompass,
   Package,
+  Activity,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -36,6 +37,13 @@ const services = [
     href: "/services/engine-propeller",
     icon: Settings,
   },
+  {
+    title: "Dynamic Propeller Balancing",
+    description: "On-aircraft vibration analysis and propeller balancing.",
+    href: "/services/dynamic-propeller-balancing",
+    icon: Activity,
+  },
+
   {
     title: "Airframe Engineering",
     description: "Structural repairs, sheet metal and fabrication.",
@@ -75,7 +83,11 @@ const services = [
 ];
 
 const about = [
-  { title: "Company Overview", href: "/about", icon: Building2 },
+  {
+    title: "Company Overview",
+    href: "/about",
+    icon: Building2,
+  },
   { title: "Our History", href: "/about/history", icon: History },
   { title: "KSM Group", href: "/about/ksm-group", icon: Users },
   {
@@ -83,15 +95,26 @@ const about = [
     href: "/about/management",
     icon: Users,
   },
+  {
+    title: "Training Development",
+    href: "/about/training-development",
+    icon: Activity,
+  },
 ];
 
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState("");
+  const [desktopActiveMenu, setDesktopActiveMenu] = useState("");
 
   const closeMenu = () => {
     setMobileOpen(false);
     setActiveMenu("");
+    setDesktopActiveMenu("");
+  };
+
+  const closeDesktopMenu = () => {
+    setDesktopActiveMenu("");
   };
 
   return (
@@ -140,28 +163,44 @@ export default function SiteHeader() {
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden items-center gap-7 lg:flex">
+
+          {/* Desktop navigation */}
+          <nav className="hidden items-center gap-7 lg:flex ">
             <Link
               href="/"
+              onClick={closeDesktopMenu}
               className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
             >
               Home
             </Link>
 
             {/* About dropdown */}
-            <div className="group relative">
+            <div className="relative">
               <button
                 type="button"
+                onClick={() =>
+                  setDesktopActiveMenu(
+                    desktopActiveMenu === "about" ? "" : "about",
+                  )
+                }
                 className="flex items-center gap-1.5 py-8 text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
               >
                 About Us
                 <ChevronDown
                   size={15}
-                  className="transition group-hover:rotate-180"
+                  className={`transition ${
+                    desktopActiveMenu === "about" ? "rotate-180" : ""
+                  }`}
                 />
               </button>
 
-              <div className="invisible absolute left-0 top-full w-64 translate-y-2 rounded-xl border border-slate-100 bg-white p-2 opacity-0 shadow-xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+              <div
+                className={`absolute left-0 top-full z-50 w-64 rounded-xl border border-slate-100 bg-white p-2 shadow-xl transition-all duration-200 ${
+                  desktopActiveMenu === "about" ?
+                    "visible translate-y-0 opacity-100"
+                  : "invisible translate-y-2 opacity-0"
+                }`}
+              >
                 {about.map((item) => {
                   const Icon = item.icon;
 
@@ -169,6 +208,7 @@ export default function SiteHeader() {
                     <Link
                       key={item.href}
                       href={item.href}
+                      onClick={closeDesktopMenu}
                       className="flex items-center gap-3 rounded-lg px-4 py-3 text-sm font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#087FC1]"
                     >
                       <Icon size={19} className="text-[#087FC1]" />
@@ -180,19 +220,31 @@ export default function SiteHeader() {
             </div>
 
             {/* Services mega menu */}
-            <div className="group static">
+            <div className="static">
               <button
                 type="button"
+                onClick={() =>
+                  setDesktopActiveMenu(
+                    desktopActiveMenu === "services" ? "" : "services",
+                  )
+                }
                 className="flex items-center gap-1.5 py-8 text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
               >
                 Our Services
                 <ChevronDown
                   size={15}
-                  className="transition group-hover:rotate-180"
+                  className={`transition ${
+                    desktopActiveMenu === "services" ? "rotate-180" : ""
+                  }`}
                 />
               </button>
-
-              <div className="invisible absolute left-0 top-full w-full translate-y-2 border-t border-slate-100 bg-white opacity-0 shadow-2xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+              <div
+                className={`absolute left-0 top-full z-50 w-full border-t border-slate-100 bg-white shadow-2xl transition-all duration-200 ${
+                  desktopActiveMenu === "services" ?
+                    "visible translate-y-0 opacity-100"
+                  : "invisible translate-y-2 opacity-0"
+                }`}
+              >
                 <div className="mx-auto grid max-w-7xl grid-cols-12 gap-10 px-8 py-10">
                   {/* Mega menu introduction */}
                   <div className="col-span-4 rounded-2xl bg-[#082B52] p-8 text-white">
@@ -212,6 +264,7 @@ export default function SiteHeader() {
 
                     <Link
                       href="/services"
+                      onClick={closeDesktopMenu}
                       className="mt-7 inline-flex items-center gap-2 rounded-lg bg-[#087FC1] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#19B5E5]"
                     >
                       Explore all services
@@ -228,6 +281,7 @@ export default function SiteHeader() {
                         <Link
                           href={item.href}
                           key={item.href}
+                          onClick={closeDesktopMenu}
                           className="group/item flex gap-4 rounded-xl p-4 transition hover:bg-slate-50"
                         >
                           <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-blue-50 text-[#087FC1] transition group-hover/item:bg-[#087FC1] group-hover/item:text-white">
@@ -250,9 +304,16 @@ export default function SiteHeader() {
                 </div>
               </div>
             </div>
-
             <Link
-              href="/quality-safety"
+              href="/instrument-calibration"
+              onClick={closeDesktopMenu}
+              className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
+            >
+              Instrument Calibration
+            </Link>
+            <Link
+              href="/instrument-calibration"
+              onClick={closeDesktopMenu}
               className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
             >
               Quality & Safety
@@ -260,6 +321,7 @@ export default function SiteHeader() {
 
             <Link
               href="/gallery"
+              onClick={closeDesktopMenu}
               className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
             >
               Gallery
@@ -267,6 +329,7 @@ export default function SiteHeader() {
 
             <Link
               href="/references"
+              onClick={closeDesktopMenu}
               className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
             >
               References

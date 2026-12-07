@@ -24,7 +24,8 @@ const slides = [
     eyebrow: "ENGINE & PROPELLER OVERHAULS",
     title: "Powering Your Aircraft.",
     highlight: "Restoring Performance.",
-    subtitle: "Specialist Engine & Propeller Maintenance and Overhauls.",
+    subtitle:
+      "Am Aircraft Organization with Specialized Engine & Propeller overhaul capability.",
     description:
       "Technical expertise in piston engine support, PT6A component repair and overhaul, and propeller maintenance, servicing and dynamic balancing.",
     image: "/images/Prop Shop.png",
