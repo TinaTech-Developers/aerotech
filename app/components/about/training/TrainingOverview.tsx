@@ -101,7 +101,7 @@ export default function TrainingOverview() {
           <div className="absolute -left-5 -top-5 h-28 w-28 border-l-4 border-t-4 border-sky-500" />
 
           <div className="relative aspect-[5/4] overflow-hidden bg-slate-100">
-            <div className="absolute inset-0 bg-[url('/images/training-overview.jpg')] bg-cover bg-center transition duration-700 hover:scale-105" />
+            <div className="absolute inset-0 bg-[url('/6.png')] bg-cover bg-center transition duration-700 hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#071b33]/80 via-transparent to-transparent" />
 
             <div className="absolute bottom-0 left-0 p-7 sm:p-9">

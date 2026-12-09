@@ -6,7 +6,7 @@ export default function ElectricalHero() {
   return (
     <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#061D38] lg:min-h-[620px]">
       <Image
-        src="/images/services/electrical-radio.jpg"
+        src="/8.png"
         alt="Aircraft electrical and radio engineering"
         fill
         priority

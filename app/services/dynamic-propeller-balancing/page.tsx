@@ -157,7 +157,7 @@ export default function DynamicPropellerBalancingPage() {
       <section className="relative min-h-[620px] overflow-hidden bg-[#071B31]">
         <div className="absolute inset-0">
           <img
-            src="/images/dynamic-propeller-balancing.jpg"
+            src="/2.png"
             alt="Aircraft propeller and aviation engineering"
             className="h-full w-full object-cover opacity-35"
           />
@@ -174,7 +174,7 @@ export default function DynamicPropellerBalancingPage() {
               Specialist Aviation Engineering
             </div>
 
-            <h1 className="text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-7xl">
+            <h1 className="text-3xl font-bold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-6xl">
               Dynamic Propeller
               <span className="block text-sky-400">Balancing.</span>
             </h1>
@@ -286,7 +286,7 @@ export default function DynamicPropellerBalancingPage() {
           <div className="relative">
             <div className="aspect-[5/4] overflow-hidden bg-slate-100">
               <img
-                src="/images/propeller-engineering.jpg"
+                src="/2.png"
                 alt="Aircraft propeller engineering and inspection"
                 className="h-full w-full object-cover transition duration-700 hover:scale-105"
               />

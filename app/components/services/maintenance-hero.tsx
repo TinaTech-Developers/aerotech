@@ -13,7 +13,7 @@ export default function MaintenanceHero() {
   return (
     <section className="relative isolate min-h-[540px] overflow-hidden bg-[#061D38] lg:min-h-[620px]">
       <Image
-        src="/images/services/aircraft-maintenance.jpg"
+        src="/8.png"
         alt="General aviation aircraft in a maintenance hangar"
         fill
         priority

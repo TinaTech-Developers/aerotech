@@ -41,7 +41,7 @@ export default function NDTOverview() {
         <div className="relative">
           <div className="relative h-[380px] overflow-hidden rounded-2xl sm:h-[480px]">
             <Image
-              src="/images/services/ndt-inspection.jpg"
+              src="/images/NDT.png"
               alt="Non-destructive testing and specialist engineering inspection"
               fill
               className="object-cover"

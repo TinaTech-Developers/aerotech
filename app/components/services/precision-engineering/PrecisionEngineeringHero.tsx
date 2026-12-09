@@ -33,7 +33,7 @@ export default function PrecisionEngineeringHero() {
       {/* Background image */}
       <div className="absolute inset-0 -z-20">
         <Image
-          src="/images/services/precision-engineering.jpg"
+          src="/images/services/NDT 2.png"
           alt="Precision engineering and metal fabrication workshop"
           fill
           priority
@@ -128,7 +128,7 @@ export default function PrecisionEngineeringHero() {
         <div className="relative mx-auto hidden w-full max-w-md lg:block">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/15 bg-[#0B3155] shadow-2xl shadow-black/30">
             <Image
-              src="/images/services/precision-workshop.jpg"
+              src="/images/services/NDT 2.png"
               alt="Engineering workshop and precision metalworking"
               fill
               className="object-cover"

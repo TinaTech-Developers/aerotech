@@ -9,7 +9,7 @@ export default function TrainingHero() {
     <section className="relative isolate flex min-h-[620px] items-center overflow-hidden bg-[#071b33]">
       {/* Background image */}
       <div className="absolute inset-0 -z-20">
-        <div className="absolute inset-0 bg-[url('/images/aviation-training.jpg')] bg-cover bg-center" />
+        <div className="absolute inset-0 bg-[url('/8.png')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#06172c] via-[#071b33]/95 to-[#071b33]/45" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#071b33]/80 via-transparent to-[#071b33]/20" />
       </div>

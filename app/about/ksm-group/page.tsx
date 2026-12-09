@@ -68,7 +68,7 @@ export default function KSMGroup() {
           <div className="relative">
             <div className="relative h-[380px] overflow-hidden rounded-2xl shadow-xl sm:h-[470px]">
               <Image
-                src="/images/about/ksm-group.jpg"
+                src="/4.png"
                 alt="Aviation engineering and aircraft maintenance"
                 fill
                 priority={false}
@@ -220,6 +220,3 @@ export default function KSMGroup() {
     </section>
   );
 }
-
-
-

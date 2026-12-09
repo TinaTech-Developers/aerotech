@@ -16,7 +16,7 @@ export default function EngineOverview() {
         <div className="relative">
           <div className="relative min-h-[360px] overflow-hidden rounded-2xl sm:min-h-[490px]">
             <Image
-              src="/images/services/engine-components.jpg"
+              src="/images/services/Engine.png"
               alt="Aircraft engine components in an engineering workshop"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

@@ -13,7 +13,7 @@ export default function AirframeHero() {
   return (
     <section className="relative isolate min-h-[540px] overflow-hidden bg-[#061D38]">
       <Image
-        src="/images/services/airframe-engineering.jpg"
+        src="/images/services/Rebuild.png"
         alt="Aircraft airframe engineering and structural maintenance"
         fill
         priority

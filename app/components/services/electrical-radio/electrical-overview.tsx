@@ -35,7 +35,7 @@ export default function ElectricalOverview() {
         <div className="relative">
           <div className="relative h-[380px] overflow-hidden rounded-2xl sm:h-[480px]">
             <Image
-              src="/images/services/electrical-radio-workshop.jpg"
+              src="/8.png"
               alt="Aircraft electrical and radio workshop"
               fill
               className="object-cover"

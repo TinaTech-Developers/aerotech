@@ -23,7 +23,7 @@ export default function MaintenanceOverview() {
         <div className="relative">
           <div className="relative min-h-[360px] overflow-hidden rounded-2xl sm:min-h-[490px]">
             <Image
-              src="/images/services/airframe-engineering.jpg"
+              src="/2.png"
               alt="Aircraft airframe engineering and maintenance work"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

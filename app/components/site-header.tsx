@@ -312,7 +312,7 @@ export default function SiteHeader() {
               Instrument Calibration
             </Link>
             <Link
-              href="/instrument-calibration"
+              href="/quality-safety"
               onClick={closeDesktopMenu}
               className="text-sm font-semibold text-slate-700 transition hover:text-[#087FC1]"
             >

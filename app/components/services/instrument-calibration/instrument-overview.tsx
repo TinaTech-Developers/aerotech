@@ -35,7 +35,7 @@ export default function InstrumentOverview() {
         <div className="relative">
           <div className="relative h-[380px] overflow-hidden rounded-2xl sm:h-[480px]">
             <Image
-              src="/images/calibration-laboratory.jpg"
+              src="/images/Componets.png"
               alt="Instrument testing and measurement equipment"
               fill
               className="object-cover"

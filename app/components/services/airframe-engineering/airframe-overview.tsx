@@ -18,7 +18,7 @@ export default function AirframeOverview() {
         <div className="relative">
           <div className="relative min-h-[360px] overflow-hidden rounded-2xl sm:min-h-[490px]">
             <Image
-              src="/images/services/airframe-workshop.jpg"
+              src="/images/services/Prop Shop2.png"
               alt="Aircraft structural engineering workshop"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

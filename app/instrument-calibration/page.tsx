@@ -99,7 +99,7 @@ export default function InstrumentCalibrationPage() {
       {/* HERO */}
       <section className="relative isolate min-h-[620px] overflow-hidden bg-[#071b33]">
         <div className="absolute inset-0 -z-20">
-          <div className="absolute inset-0 bg-[url('/images/calibration-hero.jpg')] bg-cover bg-center opacity-35" />
+          <div className="absolute inset-0 bg-[url('/images/calib.png')] bg-cover bg-center opacity-35" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#06172c] via-[#071b33]/95 to-[#071b33]/45" />
         </div>
 
@@ -204,7 +204,7 @@ export default function InstrumentCalibrationPage() {
           <div className="relative">
             <div className="absolute -left-5 -top-5 h-32 w-32 border-l-4 border-t-4 border-sky-500" />
             <div className="relative aspect-[5/4] overflow-hidden bg-slate-100">
-              <div className="absolute inset-0 bg-[url('/images/calibration-laboratory.jpg')] bg-cover bg-center" />
+              <div className="absolute inset-0 bg-[url('/images/calib.png')] bg-cover bg-center" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#071b33]/70 to-transparent" />
               <div className="absolute bottom-0 left-0 p-8 text-white">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-sky-300">

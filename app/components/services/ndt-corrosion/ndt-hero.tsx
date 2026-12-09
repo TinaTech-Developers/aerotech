@@ -6,7 +6,7 @@ export default function NDTHero() {
   return (
     <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#061D38] lg:min-h-[620px]">
       <Image
-        src="/images/services/ndt-corrosion.jpg"
+        src="/images/services/NDT 2.png"
         alt="Aircraft non-destructive testing and corrosion protection services"
         fill
         priority

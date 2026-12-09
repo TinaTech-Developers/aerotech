@@ -6,7 +6,7 @@ export default function InstrumentHero() {
   return (
     <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#061D38] lg:min-h-[620px]">
       <Image
-        src="/images/services/instrument-calibration.jpg"
+        src="/images/services/Components Landing Gear Rig.png"
         alt="Precision instrument testing and calibration"
         fill
         priority
@@ -31,8 +31,8 @@ export default function InstrumentHero() {
             Aerotech Technicians provides instrument testing and calibration
             services across pressure, temperature, electrical and dimensional
             measurement equipment. Our capabilities support measurement
-            accuracy, equipment reliability and confidence in technical
-            results across aviation and related engineering applications.
+            accuracy, equipment reliability and confidence in technical results
+            across aviation and related engineering applications.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
