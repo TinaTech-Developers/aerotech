@@ -69,7 +69,7 @@ export default function QualityCommitment() {
         <div className="relative">
           <div className="relative h-[380px] overflow-hidden rounded-2xl sm:h-[480px]">
             <Image
-              src="/images/quality-safety/quality-workmanship.jpg"
+              src="/The-Role-Of-Aircraft-Inspections-For-Aviation-Safety.jpg"
               alt="Aircraft maintenance engineering workmanship"
               fill
               className="object-cover"

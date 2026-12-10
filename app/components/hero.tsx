@@ -21,6 +21,22 @@ import {
 
 const slides = [
   {
+    eyebrow: "COMPLETE AVIATION SUPPORT",
+    title: "Everything Aviation.",
+    highlight: "Under One Roof.",
+    subtitle:
+      "Zimbabwe's One-Stop Shop for Aircraft Maintenance, Engineering and Specialist Aviation Support.",
+    description:
+      "Bringing together aircraft maintenance, airframe engineering, instrument calibration, NDT, electroplating, electrical systems and specialist technical capabilities.",
+    image: "/4.png",
+    primary: "Explore All Services",
+    primaryLink: "/services",
+    secondary: "Contact Aerotech",
+    secondaryLink: "/contact",
+    tag: "Complete Aviation Support",
+    number: "03",
+  },
+  {
     eyebrow: "ENGINE & PROPELLER OVERHAULS",
     title: "Powering Your Aircraft.",
     highlight: "Restoring Performance.",
@@ -50,22 +66,6 @@ const slides = [
     secondaryLink: "/contact",
     tag: "Aircraft Maintenance",
     number: "02",
-  },
-  {
-    eyebrow: "COMPLETE AVIATION SUPPORT",
-    title: "Everything Aviation.",
-    highlight: "Under One Roof.",
-    subtitle:
-      "Zimbabwe's One-Stop Shop for Aircraft Maintenance, Engineering and Specialist Aviation Support.",
-    description:
-      "Bringing together aircraft maintenance, airframe engineering, instrument calibration, NDT, electroplating, electrical systems and specialist technical capabilities.",
-    image: "/images/Maintenance Hangar.png",
-    primary: "Explore All Services",
-    primaryLink: "/services",
-    secondary: "Contact Aerotech",
-    secondaryLink: "/contact",
-    tag: "Complete Aviation Support",
-    number: "03",
   },
 ];
 

@@ -6,7 +6,7 @@ export default function ReferencesHero() {
   return (
     <section className="relative isolate flex min-h-[460px] items-center overflow-hidden bg-[#061D38] lg:min-h-[540px]">
       <Image
-        src="/images/references/references-hero.jpg"
+        src="/2.png"
         alt="General aviation aircraft at an airport"
         fill
         priority
@@ -22,7 +22,7 @@ export default function ReferencesHero() {
             Industry References
           </div>
 
-          <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
             Built on Experience.
             <span className="block text-cyan-400">Trusted Through</span>
             <span className="block">Professional Relationships.</span>

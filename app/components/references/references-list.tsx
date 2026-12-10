@@ -1,49 +1,41 @@
-import {
-  Building2,
-  Plane,
-  GraduationCap,
-  Factory,
-  Landmark,
-  ArrowUpRight,
-} from "lucide-react";
+import { Building2, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 const references = [
   {
-    name: "AFZ",
+    name: "Air Force of Zimbabwe",
     category: "Aviation",
-    icon: Plane,
+    logo: "/images/references/afz.webp",
     number: "01",
   },
   {
-    name: "GRAND AIR Charter Servivce",
+    name: "Grand Air Charter Services",
     category: "Aviation",
-    icon: Plane,
+    logo: "/images/references/grand-air.png",
     number: "02",
   },
-
   {
     name: "CATS",
-    category: "Aviation",
-    icon: Plane,
+    category: "Aviation Training",
+    logo: "/images/references/cats.jpeg",
     number: "03",
   },
   {
     name: "CATA",
     category: "Aviation",
-    icon: Plane,
+    logo: "/images/references/cata.webp",
     number: "04",
   },
-
   {
     name: "Charter Operators",
     category: "Aviation",
-    icon: Plane,
+    logo: null,
     number: "05",
   },
   {
     name: "Private Operators",
     category: "Aviation",
-    icon: Plane,
+    logo: null,
     number: "06",
   },
 ];
@@ -72,7 +64,7 @@ export default function ReferencesList() {
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {references.map((reference) => {
-            const Icon = reference.icon;
+            // const Icon = reference.icon;
 
             return (
               <div
@@ -83,8 +75,21 @@ export default function ReferencesList() {
                   {reference.number}
                 </div>
 
-                <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-[#082B52] text-cyan-400 transition group-hover:bg-[#087FC1] group-hover:text-white">
-                  <Icon size={27} />
+                <div className="relative flex h-20 w-full items-center justify-start">
+                  {reference.logo ?
+                    <div className="relative flex h-20 w-44 items-center justify-start">
+                      <Image
+                        src={reference.logo}
+                        alt={`${reference.name} logo`}
+                        fill
+                        className="object-contain object-left"
+                        sizes="176px"
+                      />
+                    </div>
+                  : <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-[#082B52] text-cyan-400">
+                      <Building2 size={28} />
+                    </div>
+                  }
                 </div>
 
                 <div className="relative mt-8">

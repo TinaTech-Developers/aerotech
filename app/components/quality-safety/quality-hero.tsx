@@ -6,7 +6,7 @@ export default function QualityHero() {
   return (
     <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#061D38] lg:min-h-[620px]">
       <Image
-        src="/images/quality-safety/quality-hero.jpg"
+        src="/images/services/IMG_1171_edited.png"
         alt="Aircraft maintenance engineering and safety"
         fill
         priority
@@ -22,7 +22,7 @@ export default function QualityHero() {
             Quality, Safety & Airworthiness
           </div>
 
-          <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
             Safety in Every Detail.
             <span className="block text-cyan-400">
               Reliability in Every Service.

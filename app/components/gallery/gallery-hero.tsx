@@ -6,7 +6,7 @@ export default function GalleryHero() {
   return (
     <section className="relative isolate flex min-h-[480px] items-center overflow-hidden bg-[#061D38] lg:min-h-[560px]">
       <Image
-        src="/images/gallery/gallery-hero.jpg"
+        src="/4.png"
         alt="Aircraft at an aviation maintenance facility"
         fill
         priority
@@ -21,7 +21,7 @@ export default function GalleryHero() {
             <Camera size={16} />A closer look at Aerotech
           </div>
 
-          <h1 className="text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl">
             Our Work.
             <span className="block text-cyan-400">Our Capabilities.</span>
             <span className="block">Our Gallery.</span>
